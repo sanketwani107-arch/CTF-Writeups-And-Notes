@@ -8,5 +8,5 @@
 * **Defensive Security (Blue Team) (SOC) :**  
   Prevent the system & network from attackers (like monitor the system & handling alerts).
 
-* **GoBuster Tool :**  
+* **GoBuster Tool :**   
   Is used to find hidden folders & pages of a website.
