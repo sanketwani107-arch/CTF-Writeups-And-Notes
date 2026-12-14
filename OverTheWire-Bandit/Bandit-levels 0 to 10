@@ -49,3 +49,13 @@ The commands are very best for checking & fixing the system's hidden settings, n
   * `du -h` : Shows size in human readable form (MB, KB, GB).
   * `du -a` : Shows individual file size also with folders.
   * `du -sh` : Shows the total summary size of specific one folder.
+
+# OverTheWire Bandit (Levels 0 to 7)
+
+- **Level 0 -> 1:** Used `ls` and `cat readme` to read the password file.
+- **Level 1 -> 2:** Used `cat ./-` to read a file named `-`.
+- **Level 2 -> 3:** Used `cat "spaces in this filename"` for filenames with spaces.
+- **Level 3 -> 4:** Used `ls -la` inside `inhere` folder to find a hidden file.
+- **Level 4 -> 5:** Used `file ./*` to identify the human-readable ASCII text file.
+- **Level 5 -> 6:** Used `find . -type f -size 1033c ! -executable` to locate the exact file.
+- **Level 6 -> 7:** Used `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null` to search across the server.
