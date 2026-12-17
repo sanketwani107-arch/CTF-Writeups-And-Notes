@@ -55,7 +55,9 @@ The commands are very best for checking & fixing the system's hidden settings, n
 - **Level 0 -> 1:** Used `ls` and `cat readme` to read the password file.
 - **Level 1 -> 2:** Used `cat ./-` to read a file named `-`.
 - **Level 2 -> 3:** Used `cat "spaces in this filename"` for filenames with spaces.
-- **Level 3 -> 4:** Used `ls -la` inside `inhere` folder to find a hidden file.
-- **Level 4 -> 5:** Used `file ./*` to identify the human-readable ASCII text file.
-- **Level 5 -> 6:** Used `find . -type f -size 1033c ! -executable` to locate the exact file.
-- **Level 6 -> 7:** Used `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null` to search across the server.
+- **Level 3 -> 4:** Used 'cd inhere'to get in folder,then use 'find'to show hidden file and last 'cat (the hidden file name)'.
+- **Level 4 -> 5:** Went inside `inhere` folder and checked files one by one using `file` command (like `file ./-file00`, `file ./-file01`, etc.) to find the ASCII text file, then read it with `cat`.
+- **Level 5 -> 6:** Used `find inhere -size 1033c` to locate the file, then read it with `cat`.
+- **Level 6 -> 7:** Used `find / -user bandit7 -group bandit6 -size 33c` to locate the file across the server and read it with `cat`.
+- **Level 7 -> 8:** Used `grep millionth data.txt` to find the password next to the word `millionth`.
+- **Level 8 -> 9:** Used `sort data.txt | uniq -u` to find the only line that occurs once.
