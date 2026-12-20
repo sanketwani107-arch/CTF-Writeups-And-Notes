@@ -50,56 +50,56 @@ The commands are very best for checking & fixing the system's hidden settings, n
   * `du -a` : Shows individual file size also with folders.
   * `du -sh` : Shows the total summary size of specific one folder.
 
-**10. 'man':** Help book — used to read the manual of any command.
+10. **`man`**: Help book — used to read the manual of any command.
     * e.g., `man grep` (`q` for exit)
 
-**11. 'grep':** To find a specific word in a file.
+11. **`grep`**: To find a specific word in a file.
     * e.g., `grep "pass" file.txt`
-    * `-i`: Matches both uppercase & lowercase letters.
+    * `-i` : Matches both uppercase & lowercase letters.
       * e.g., `grep -i "pass" data.txt` (matches `pass`, `PASS`, `Pass`)
-    * `-v`: Shows lines which do not contain the word.
+    * `-v` : Shows lines which do not contain the word.
       * e.g., `grep -v "error" log.txt` (shows all lines except `"error"`)
     * `-r` (Recursive search): Searches all files inside the folder at once.
       * e.g., `grep -r "password" ./folder/` (searches all files in folder to find `"password"`)
 
-**12. 'sort':** Used to arrange strings or lines into ascending, descending, or alphabetical order.
-    * `-r`: Reverse order (largest to smallest).
+12. **`sort`**: Used to arrange strings or lines into ascending, descending, or alphabetical order.
+    * `-r` : Reverse order (largest to smallest).
       * e.g., `sort -r names.txt`
-    * `-n`: Sorts numbers properly by value instead of text.
-    * `-u`: Unique sort — sorts lines & removes duplicates at the same time.
+    * `-n` : Sorts numbers properly by value instead of text.
+    * `-u` : Unique sort — sorts lines & removes duplicates at the same time.
 
-**13. 'uniq':** Filters duplicates (always use `sort` first).
-    * `-u`: Unique sort — shows lines that appear only once.
+13. **`uniq`**: Filters duplicates (always use `sort` first).
+    * `-u` : Unique sort — shows lines that appear only once.
       * e.g., `sort data.txt | uniq -u`
-    * `-d`: Shows only lines that appeared multiple times.
+    * `-d` : Shows only lines that appeared multiple times.
       * e.g., `sort data.txt | uniq -d`
-    * `-c`: Displays the count of how many times each line repeats.
+    * `-c` : Displays the count of how many times each line repeats.
       * e.g., `sort data.txt | uniq -c`
 
-**14. 'strings':** Used to extract readable text from binary files.
-    * `-n 8`: Prints only words that are at least 8 characters long.
+14. **`strings`**: Used to extract readable text from binary files.
+    * `-n 8` : Prints only words that are at least 8 characters long.
       * e.g., `strings -n 8 data.bin`
 
-**15. 'base64':** Used to encode & decode text.
-    * `-d`: Decodes base64 encoded text back into normal readable text.
+15. **`base64`**: Used to encode & decode text.
+    * `-d` : Decodes base64 encoded text back into normal readable text.
       * e.g., `base64 -d encoded.txt`
 
-**16. 'tr':** Used to replace or delete characters.
-    * `-d`: Deletes specific characters.
+16. **`tr`**: Used to replace or delete characters.
+    * `-d` : Deletes specific characters.
       * e.g., `echo "pass123" | tr -d '0-9'` (deletes all digits, leaving `'pass'`)
-    * `'a-z' 'A-Z'`: Converts lowercase letters to uppercase form.
+    * `'a-z' 'A-Z'` : Converts lowercase letters to uppercase form.
       * e.g., `echo "bandit" | tr 'a-z' 'A-Z'` (Output: `BANDIT`)
 
-**17. 'tar':** Used to archive multiple files & extract files.
+17. **`tar`**: Used to archive multiple files & extract files.
     * e.g., `tar -xvf box.tar` (Output: `file1.txt` & `file2.txt` extracted from `box.tar`)
 
-**18. 'gzip':** Used to compress or decompress the size of any `.gz` file.
+18. **`gzip`**: Used to compress or decompress the size of any `.gz` file.
     * e.g., `gzip -d note.txt.gz` (Output: `note.txt.gz` decompressed to `note.txt`)
 
-**19. 'bzip2':** Used to tightly compress & decompress any `.bz2` file.
+19. **`bzip2`**: Used to tightly compress & decompress any `.bz2` file.
     * e.g., `bzip2 -d note.txt.bz2` (Output: `note.txt.bz2` decompressed into normal `note.txt` form)
 
-**20. 'xxd':** Used to convert a file into hexadecimal (`0-9` & `a-f`) format and back to normal form.
+20. **`xxd`**: Used to convert a file into hexadecimal (`0-9` & `a-f`) format and back to normal form.
     * e.g., `echo "hi" | xxd` (Output: `00000000: 6869 0a  hi.`, convert back to normal form using `xxd -r`)
 
 # OverTheWire Bandit (Levels 0 to 7)
