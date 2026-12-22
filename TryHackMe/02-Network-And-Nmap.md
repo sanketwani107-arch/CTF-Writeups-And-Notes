@@ -59,4 +59,3 @@ DHCP is used to auto-assign IP address to a new device.
   4. **DHCP ACK:** Server provides a final approval & device starts the usage of new IP.
 
 </details>
-```[cite: 7, 8, 9, 10]
