@@ -95,7 +95,18 @@ It is a networking framework (rulebook) which dictates how all networked devices
 
 ### 7 Layers of OSI Model
 
-(7. Application → 6. Presentation → 5. Session → 4. Transport → 3. Network → 2. Data Link → 1. Physical)
+```mermaid
+flowchart TD
+    L7["7. Application (Web browsers, Emails, GUIs)"]
+    L6["6. Presentation (Translation, Encryption - HTTPS)"]
+    L5["5. Session (Connections & Checkpoints)"]
+    L4["4. Transport (TCP - Reliable / UDP - Fast)"]
+    L3["3. Network (IP Addresses, Routers, OSPF/RIP)"]
+    L2["2. Data Link (MAC Address, NIC)"]
+    L1["1. Physical (Ethernet Cables, 0s & 1s)"]
+
+    L7 --> L6 --> L5 --> L4 --> L3 --> L2 --> L1
+```
 
 1. **Physical:** This layer refers to physical components (e.g., Ethernet cables) that transmit data as electrical signals in binary form (0's and 1's).
 2. **Data Link:** This layer receives a packet from the network layer (including IP) & adds the physical MAC address of the receiver device using NIC (Network Interface Card), which comes with a unique MAC address to identify the exact receiver device.
