@@ -1,4 +1,4 @@
-# Room: Intro to LAN
+# 02 Room: Intro to LAN
 **Path:** Pre Security | **Platform:** TryHackMe
 
 ## TL;DR (Key Takeaways)
@@ -59,3 +59,54 @@ DHCP is used to auto-assign IP address to a new device.
   4. **DHCP ACK:** Server provides a final approval & device starts the usage of new IP.
 
 </details>
+------------------------------------------------------
+# 03 Room: OSI Model
+**Path:** Pre Security | **Platform:** TryHackMe
+
+## TL;DR (Key Takeaways)
+* OSI Model (Open Systems Interconnection) is a 7-layer networking rulebook that dictates how networked devices send, receive, and interpret data.
+* Encapsulation is the process of adding information to data at each layer as it travels through the OSI model.
+* Layers 1–4 handle physical signals, MAC/IP addressing, routing (OSPF, RIP), and data delivery via TCP (reliable) or UDP (faster).
+* Layers 5–7 manage sessions with checkpoints, data translation/encryption (like HTTPS), and user-facing apps/GUIs (web browsers, emails).
+
+## Useful Commands / Key Terms
+
+| Term | Purpose / Role |
+| :--- | :--- |
+| **OSI Model** | Open Systems Interconnection — 7-layer networking framework (rulebook). |
+| **Encapsulation** | Adding a piece of information to data at each layer of the OSI model. |
+| **NIC** | Network Interface Card — comes with a unique MAC address to identify exact receiver device. |
+| **OSPF / RIP** | Routing protocols that pick the shortest, most reliable, and fastest path. |
+| **TCP** | Transmission Control Protocol — reliable, uses synchronization and error checking (slower). |
+| **UDP** | User Datagram Protocol — faster, no guarantee/error checking (e.g., video streaming). |
+| **Checkpoints** | Used in Session layer to resume paused/interrupted data from the last checkpoint. |
+| **GUI** | Graphical User Interface — used by apps at the Application layer to interact with network data. |
+
+<details>
+<summary><b>Click to expand: Full Detailed Notes</b></summary>
+
+### OSI Model (Open Systems Interconnection)
+
+It is a networking framework (rulebook) which dictates how all networked devices will send, receive & interpret data.
+
+* **Encapsulation:** When data travels through each layer of the OSI model, the piece of information is added to this data; the process is called encapsulation.
+
+### 7 Layers of OSI Model
+
+(7. Application → 6. Presentation → 5. Session → 4. Transport → 3. Network → 2. Data Link → 1. Physical)
+
+1. **Physical:** This layer refers to physical components (e.g., Ethernet cables) that transmit data as electrical signals in binary form (0's and 1's).
+2. **Data Link:** This layer receives a packet from the network layer (including IP) & adds the physical MAC address of the receiver device using NIC (Network Interface Card), which comes with a unique MAC address to identify the exact receiver device.
+3. **Network:** This layer determines the optimal (best) path (routing) to deliver packets (data) across networks using IP addresses & routers.
+   * Protocols like **OSPF** (Open Shortest Path First) & **RIP** (Routing Information Protocol) pick the shortest, most reliable, & fastest path (e.g., fiber is faster than copper).
+4. **Transport:** Handles data delivery using:
+   * **TCP (Transmission Control Protocol):** It is reliable, uses synchronization (between transmitter & receiver), error checking, & is slower (e.g., emails, downloads).
+   * **UDP (User Datagram Protocol):** It is faster, no guarantee/error checking (e.g., video streaming).
+5. **Session:** This layer creates, maintains & closes unique connections (sessions) between computers, & uses checkpoints so only lost/newest data needs to be resent (e.g., resuming a paused/interrupted download from the last checkpoint instead of 0%).
+6. **Presentation:** This layer acts as a translator & handles data standardization so different apps can understand the same data. It also handles encryption (like HTTPS) (e.g., an email sent from Outlook displays properly in Gmail, & HTTPS encrypts data on secure websites).
+7. **Application:** This layer is the application like GUI (Graphical User Interface) (mobile apps) & protocols to interact with network data (e.g., web browsers, emails).
+
+</details>
+```[cite: 11, 12, 13, 14]
+
+*(Copy karte waqt end se `[cite: 11, 12, 13, 14]` hata dena!)*
