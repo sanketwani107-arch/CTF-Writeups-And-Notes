@@ -59,7 +59,9 @@ DHCP is used to auto-assign IP address to a new device.
   4. **DHCP ACK:** Server provides a final approval & device starts the usage of new IP.
 
 </details>
+
 ------------------------------------------------------
+
 # 03 Room: OSI Model
 **Path:** Pre Security | **Platform:** TryHackMe
 
@@ -107,6 +109,3 @@ It is a networking framework (rulebook) which dictates how all networked devices
 7. **Application:** This layer is the application like GUI (Graphical User Interface) (mobile apps) & protocols to interact with network data (e.g., web browsers, emails).
 
 </details>
-```[cite: 11, 12, 13, 14]
-
-*(Copy karte waqt end se `[cite: 11, 12, 13, 14]` hata dena!)*
