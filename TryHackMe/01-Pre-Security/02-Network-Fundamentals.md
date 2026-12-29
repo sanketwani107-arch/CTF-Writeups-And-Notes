@@ -120,6 +120,7 @@ flowchart TD
 7. **Application:** This layer is the application like GUI (Graphical User Interface) (mobile apps) & protocols to interact with network data (e.g., web browsers, emails).
 
 </details>
+
 ---------
 
 # Room 4: Packets & Frames
