@@ -120,3 +120,69 @@ flowchart TD
 7. **Application:** This layer is the application like GUI (Graphical User Interface) (mobile apps) & protocols to interact with network data (e.g., web browsers, emails).
 
 </details>
+---------
+# Room 4: Packets & Frames
+**Path:** Pre Security | **Platform:** TryHackMe
+
+## TL;DR (Key Takeaways)
+* Packets (Layer 3, IP headers) and Frames (Layer 2, MAC addresses) are small pieces of data that combine to form a larger message.
+* IP Packet Headers include TTL (sets a timer so lost packets expire), Checksum (checks if data is damaged/changed), and Source/Destination IP.
+* TCP is reliable and uses a Three-Way Handshake (`SYN → SYN/ACK → ACK`, closes with `FIN`/`RST`), while UDP is fast with no handshake—best for live video streaming and voice calls.
+* Ports (`0–65535`) act as virtual doors routing data to the right app (`0–1024` are common ones like FTP `21`, SSH `22`, HTTP `80`, HTTPS `443`, SMB `445`, RDP `3389`).
+
+## Useful Commands / Key Terms
+
+| Term / Port | Purpose / Role |
+| :--- | :--- |
+| **Packet** | Small piece of data from Layer 3 (Network layer) containing IP header. |
+| **Frame** | Used at Layer 2 (Data Link); encapsulates packet and adds MAC address. |
+| **TTL (Time to Live)** | Sets a timer so lost packets expire. |
+| **Checksum** | Mathematical calculation to check if data is damaged or changed. |
+| **TCP** | Reliable; connects via Three-Way Handshake (`SYN → SYN/ACK → ACK`), closes with `FIN` or `RST`. |
+| **UDP** | Fast; sends data quickly without handshake (live video streaming, voice calls). |
+| **Ports (`0–65535`)** | Virtual doors sending data to the right app (`0–1024` are standard/common). |
+| **Common Ports** | FTP (`21`), SSH (`22`), HTTP (`80`), HTTPS (`443`), SMB (`445`), RDP (`3389`). |
+| **Non-standard Ports** | Add a colon (`:`) followed by the port number (e.g., `:8080`) to connect. |
+
+<details>
+<summary><b>Click to expand: Full Detailed Notes</b></summary>
+
+### 1. Packets & Frames
+
+Are small pieces of data that, when forming together, make a large piece of information/message.
+
+* **Packet:** Is a piece of data from Layer 3 (Network layer) of OSI model containing info such as IP header.
+* **Frames:** Is used at Layer 2 (Data Link) which encapsulates packet & adds additional info such as MAC address.
+
+### 2. IP Packet Headers
+
+* **TTL (Time to Live):** Sets a timer so lost packets expire.
+* **Checksum:** Is a mathematical calculation which checks the recommended output. It checks if the data is damaged or changed.
+* **Source / Destination IP:** Shows who sent data & where it is going.
+
+### 3. TCP (Transmission Control Protocol)
+
+Is reliable. TCP connects first using a Three-Way Handshake (`SYN → SYN/ACK → ACK`) to make sure all data arrives safely and in order, then closes with `FIN` or `RST`.
+
+### 4. UDP (User Datagram Protocol)
+
+Is fast — sends data quickly without a handshake or checking if it arrived. Best for live video streaming & voice calls.
+
+### 5. Ports (0–65535)
+
+Virtual doors on a device that send data to the right app. Ports `0–1024` are the standard/common ones.
+
+### 6. Common Ports
+
+* **FTP (`21`):** File Transfer Protocol — for files.
+* **SSH (`22`):** Secure Shell — for secure login.
+* **HTTP (`80`):** For websites.
+* **HTTPS (`443`):** For secure websites.
+* **SMB (`445`):** Server Message Block — for file/printer sharing.
+* **RDP (`3389`):** Remote Desktop Protocol — for remote desktop.
+
+### 7. Non-standard Ports
+
+If a service runs on a different port than its default (like a website on port `8080`), must add a colon (`:`) followed by the port to connect.
+
+</details>
