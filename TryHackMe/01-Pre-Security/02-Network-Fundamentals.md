@@ -164,6 +164,7 @@ Are small pieces of data that, when forming together, make a large piece of info
 
 ### 3. TCP (Transmission Control Protocol)
 
+```text
 +-----------------------------------+-----------------------------------+
 |       TCP/IP Model (4 Layers)     |        OSI Model (7 Layers)       |
 +-----------------------------------+-----------------------------------+
@@ -180,7 +181,7 @@ Are small pieces of data that, when forming together, make a large piece of info
 |   Network Interface Layer         |  2. Data Link (MAC / Frames)      |
 |   (2 OSI layers combined)         |  1. Physical (Cables / Wi-Fi)     |
 +-----------------------------------+-----------------------------------+
-
+```
 Is reliable. TCP connects first using a Three-Way Handshake (`SYN → SYN/ACK → ACK`) to make sure all data arrives safely and in order, then closes with `FIN` or `RST`.
 
 ### 4. UDP (User Datagram Protocol)
