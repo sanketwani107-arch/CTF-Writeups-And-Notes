@@ -164,6 +164,23 @@ Are small pieces of data that, when forming together, make a large piece of info
 
 ### 3. TCP (Transmission Control Protocol)
 
++-----------------------------------+-----------------------------------+
+|       TCP/IP Model (4 Layers)     |        OSI Model (7 Layers)       |
++-----------------------------------+-----------------------------------+
+|                                   |  7. Application                   |
+|   Application Layer               |  6. Presentation                  |
+|   (3 OSI layers combined)         |  5. Session                       |
++-----------------------------------+-----------------------------------+
+|   Transport Layer                 |  4. Transport                     |
+|   (1 OSI layer - Same)            |     (TCP / UDP)                   |
++-----------------------------------+-----------------------------------+
+|   Internet Layer                  |  3. Network                       |
+|   (1 OSI layer - Renamed)         |     (IP Address & Routing)        |
++-----------------------------------+-----------------------------------+
+|   Network Interface Layer         |  2. Data Link (MAC / Frames)      |
+|   (2 OSI layers combined)         |  1. Physical (Cables / Wi-Fi)     |
++-----------------------------------+-----------------------------------+
+
 Is reliable. TCP connects first using a Three-Way Handshake (`SYN → SYN/ACK → ACK`) to make sure all data arrives safely and in order, then closes with `FIN` or `RST`.
 
 ### 4. UDP (User Datagram Protocol)
