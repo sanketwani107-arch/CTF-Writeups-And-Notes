@@ -206,3 +206,85 @@ Virtual doors on a device that send data to the right app. Ports `0–1024` are 
 If a service runs on a different port than its default (like a website on port `8080`), must add a colon (`:`) followed by the port to connect.
 
 </details>
+
+---------
+
+# Room 5: Extending Your Network
+**Path:** Pre Security | **Platform:** TryHackMe
+
+## TL;DR (Key Takeaways)
+* Port Forwarding connects internal applications and services to the internet (e.g., via a router).
+* Firewalls (Layers 3 & 4) control network traffic—either Stateful (smart, checks whole connection) or Stateless (fast, checks one packet using fixed rules)—and come in Hardware or Software forms.
+* VPNs safely connect devices across private networks over the internet via an encrypted tunnel (using PPP, PPTP, or IPSec) for privacy, anonymity, and remote access.
+* Routers (Layer 3) connect different networks via routing, Switches connect multiple devices (Layer 2 via MAC, Layer 3 via IP), and VLANs virtually split a physical switch to improve security through network segregation.
+
+## Useful Commands / Key Terms
+
+| Term | Purpose / Role |
+| :--- | :--- |
+| **Port Forwarding** | Connects internal applications & services to the internet (e.g., router). |
+| **Stateful Firewall** | Checks the whole connection; blocks entire device if something goes wrong (uses more memory/CPU). |
+| **Stateless Firewall** | Checks one packet at a time using fixed rules; good for big attacks like DDoS. |
+| **VPN** | Virtual Private Network — connects private networks safely over the internet using a tunnel. |
+| **PPP / PPTP / IPSec** | VPN technologies handling authentication, tunneling, and encryption. |
+| **Router** | Connects different networks worldwide and forwards data using routing (Layer 3). |
+| **Layer 2 Switch** | Forwards frames (encapsulated IP packets) using MAC address (Data Link layer). |
+| **Layer 3 Switch** | Forwards frames via MAC address and routes IP packets using IP protocol. |
+| **VLAN** | Virtual Local Area Network — splits devices on the same switch into separate networks for security. |
+
+<details>
+<summary><b>Click to expand: Full Detailed Notes</b></summary>
+
+### 1. Port Forwarding
+
+It is an essential component used to connect applications & services to the internet (e.g., router).
+
+* Without port forwarding, other devices & users are unable to access this website or application & the server is only accessible to their internal network.
+
+### 2. Firewall
+
+Is a device within a network responsible for determining what traffic is allowed to enter and exit.
+
+* **Firewalls are in two types:**
+  1. **Stateful:** It checks the whole connection & it is smart and blocks the entire device if something goes wrong, but it uses more memory/CPU.
+  2. **Stateless:** It checks one packet at a time using fixed rules. It uses less memory/CPU (good for big attacks like DDoS), but it cannot handle anything outside its rules.
+* **Forms of Firewalls:**
+  1. **Hardware:** A physical box for big networks or our home WiFi router.
+  2. **Software:** A program that runs on an OS (like Snort, Windows Defender, or Ubuntu's UFW).
+* Firewalls work on **Layer 3 (Network)** & **Layer 4 (Transport)**.
+
+### 3. VPN (Virtual Private Network)
+
+Connects devices on different private networks safely over the internet using a private path called a tunnel.
+
+* **Benefits:**
+  1. **Connects from different locations:** Links offices in different geographical areas so employees can access shared resources like servers.
+  2. **Privacy:** It encrypts our data so only senders & receivers have access to read the data; it protects you from sniffing — especially on public WiFi.
+  3. **Anonymity:** Hides your traffic (search history/data) from ISP & intermediaries (data breaches). This works only when VPN doesn't log our data/history.
+* **VPN Technologies:**
+  1. **PPP (Point-to-Point Protocol):** Handles authentication & encryption using private key & public certificate (similar to SSH). Cannot leave a network on its own (non-routable).
+  2. **PPTP (Point-to-Point Tunneling Protocol):** Allows PPP to travel outside a network. Easy to setup & widely supported, but uses weak encryption.
+  3. **IPSec:** Encrypts data using the existing IP framework. Harder to setup, but offers strong encryption.
+
+### 4. Router
+
+Is used to connect different networks worldwide & forwards data between them using routing.
+
+* **Routing:** The process of selecting a best path across networks based on shortest distance, reliability & faster medium (e.g., fiber vs copper).
+* It operates at **Layer 3 (Network layer)** of OSI model.
+* It provides a web interface or console for admins to configure rules like port forwarding & firewalling.
+
+### 5. Switch
+
+It is a dedicated device that connects multiple devices (8 to 64) within a network using Ethernet cables.
+
+* **Layer 2 Switch (Data Link layer):** Forwards frames (containing encapsulated IP packets) to the specific device using its MAC address. It cannot operate at Layer 3.
+* **Layer 3 Switch (Network layer + Data Link layer):** It is more advanced than Layer 2 — forwards frames using MAC address & also routes IP packets between devices/networks using IP protocol.
+
+### 6. VLAN (Virtual Local Area Network)
+
+Virtually splits devices connected to the same physical switch into separate networks (e.g., Sales: `192.168.1.1` & Accounting: `192.168.2.1`).
+
+* It improves security through network segregation — both groups can access the internet, but cannot communicate with each other unless specific admin rules allow it.
+
+</details>
